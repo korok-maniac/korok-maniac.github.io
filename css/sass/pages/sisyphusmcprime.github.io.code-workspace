@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../.."
+		},
+		{
+			"path": "../../../../posts/beamng-agentic"
+		},
+		{
+			"path": "../../../../../Coding/Research/beamng-lib"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "sisyphusmcprime.github.io"
+	}
+}

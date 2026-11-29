@@ -10,8 +10,8 @@ html {
 }
 
 body {
-  background-color: #FAF7F0;
-  color: #4A4947;
+  background-color: #EBEBD8;
+  color: #455230;
   box-sizing: border-box;
   padding: 20px 8px;
   font-family: monospace;
@@ -25,7 +25,7 @@ body > * {
 }
 
 .container { /* the container that wraps EVERYTHING */
-  border: 2.4px solid #D8D2C2;
+  border: 2.4px solid #9BA685;
   padding: 5px 16px;
   margin: 4px;
   max-height: fit-content;
@@ -40,7 +40,7 @@ canvas.container {
 }
 
 select {
-  border: 2.4px solid #D8D2C2;
+  border: 2.4px solid #9BA685;
   padding: 4px 10px;
   font-weight: bold;
   text-decoration: underline;
@@ -59,8 +59,8 @@ ol {
 }
 
 li {
-  background-color: #B17457;
-  color: #FAF7F0;
+  background-color: #637545;
+  color: #EBEBD8;
   margin: 2.4px 20px;
   padding: 4px 6px;
   font-size: 13px;
@@ -77,13 +77,13 @@ ol > li::before {
 }
 
 ol > li.marker-white::before {
-  background-color: #D8D2C2;
-  color: #FAF7F0;
+  background-color: #9BA685;
+  color: #637545;
 }
 
 ol > li.marker-brown::before {
-  background-color: #B17457;
-  color: #FAF7F0;
+  background-color: #637545;
+  color: #637545;
 }
 
 h1 {
@@ -91,7 +91,7 @@ h1 {
   padding: 0;
   font-size: 40px;
   font-weight: bold;
-  color: #B17457;
+  color: #637545;
 }
 
 h2 {
@@ -99,7 +99,7 @@ h2 {
   padding: 0;
   font-size: 28px;
   font-weight: bold;
-  color: #B17457;
+  color: #637545;
 }
 
 h3 {
@@ -107,11 +107,11 @@ h3 {
   padding: 0;
   font-size: 16px;
   font-weight: bold;
-  color: #4A4947;
+  color: #455230;
 }
 
 hr {
-  color: #FAF7F0;
+  color: #EBEBD8;
 }
 
 .url {
@@ -123,8 +123,8 @@ hr {
 
 /* Links */
 a {
-  background-color: #FAF7F0;
-  color: #4A4947;
+  background-color: #EBEBD8;
+  color: #455230;
   padding: 2px 3.2px;
   font-size: 13px;
   font-weight: 525;
@@ -167,7 +167,7 @@ a {
   max-height: none;
   padding: 4px;
   background-color: transparent;
-  --matrix-color: #B17457;
-  --matrix-bg-color: #FAF7F0;
+  --matrix-color: #637545;
+  --matrix-bg-color: #EBEBD8;
   --matrix-bg-alpha: 0.15;
 }

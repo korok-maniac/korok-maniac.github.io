@@ -8,8 +8,8 @@ html {
 }
 
 body {
-  background-color: #FAF7F0;
-  color: #4A4947;
+  background-color: #EBEBD8;
+  color: #455230;
   box-sizing: border-box;
   padding: 20px 8px;
   font-family: monospace;
@@ -23,7 +23,7 @@ body > * {
 }
 
 .container { /* the container that wraps EVERYTHING */
-  border: 2.4px solid #D8D2C2;
+  border: 2.4px solid #9BA685;
   padding: 5px 16px;
   margin: 4px;
   max-height: fit-content;
